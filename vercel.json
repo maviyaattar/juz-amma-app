@@ -1,0 +1,46 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/download",
+      "destination": "https://github.com/maviyaattar/juz-amma-app/releases/download/v2-latest/juz-amma-v2.apk",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/juz-amma-v2.apk",
+      "destination": "https://github.com/maviyaattar/juz-amma-app/releases/download/v2-latest/juz-amma-v2.apk",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/juz-amma-v1.apk",
+      "destination": "https://github.com/maviyaattar/juz-amma-app/releases/download/v2-latest/juz-amma-v2.apk",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/api/version", "destination": "/version.json" },
+    { "source": "/api/update", "destination": "/update.json" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/(version.json|update.json|assets/data/web_juz30.json)",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=600, stale-while-revalidate=86400" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}

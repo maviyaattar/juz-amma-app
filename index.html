@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Juz Amma — Offline Quran Player, Reader &amp; Tafseer for Android</title>
+  <meta name="description" content="A serene, 100% offline native Android sanctuary for Juz 30 (Surahs 78–114). Recitation by Mishary Rashid Alafasy with Bismillah pre-roll, Urdu, Hindi &amp; English translations, and Ayah-by-Ayah Tafseer. Zero ads.">
+  <meta name="keywords" content="Juz Amma, Quran Player, Juz 30, Offline Quran, Hindi Quran Translation, Tafsir Ibn Kathir, Mishary Alafasy, Maulana Jalandhry, Islamic Android App">
+  <meta name="author" content="Maviya Attar (contact@maviyaattar.dev)">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#0F5132">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Juz Amma — Offline Quran Player, Reader &amp; Tafseer">
+  <meta property="og:description" content="100% offline native Android player for Juz 30. Bismillah pre-roll, Urdu, Hindi &amp; English translations, Ayah-by-Ayah Tafseer, and zero ads.">
+  <meta property="og:image" content="/assets/images/icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/images/icon.png">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-link" aria-label="Juz Amma Home">
+        <img src="/assets/images/icon.png" alt="Juz Amma Icon" class="brand-icon" width="38" height="38">
+        <div class="brand-text-group">
+          <span class="brand-name">Juz Amma</span>
+          <span class="brand-badge">Version 2</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <a href="#live-reader">Live Reader</a>
+        <a href="#features">What's New</a>
+        <a href="#surahs">37 Surahs</a>
+        <a href="#details">Specs</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/downloads/juz-amma-v2.apk" class="btn btn-primary btn-sm" download>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download APK
+        </a>
+      </nav>
+
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" role="region" aria-label="Mobile Navigation">
+      <a href="#live-reader">Live Web Reader &amp; Audio</a>
+      <a href="#features">Version 2 Features</a>
+      <a href="#surahs">Browse All 37 Surahs</a>
+      <a href="#details">APK Specs &amp; Install Guide</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-status">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Version 2 Release • 100% Offline • Zero Ads
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Juz 'Amma — Built for quiet, offline recitation.
+          </h1>
+
+          <p class="hero-subtitle">
+            All 37 Surahs (78–114) and 564 Ayahs bundled offline for Android. Recitation by Sheikh Mishary Rashid Alafasy with Bismillah pre-roll, authentic Urdu, Hindi, and English translations, plus Ayah-by-Ayah Tafseer.
+          </p>
+
+          <div class="hero-actions">
+            <a href="/downloads/juz-amma-v2.apk" class="btn btn-primary" download id="heroDownloadBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Android APK (100.1 MB)
+            </a>
+            <a href="#live-reader" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polygon points="5 3 19 12 5 21 5 3" />
+              </svg>
+              Try Live Web Reader
+            </a>
+          </div>
+
+          <div class="hero-facts">
+            <span class="hero-fact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Android 5.0–15+
+            </span>
+            <span class="hero-fact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Urdu, Hindi &amp; English
+            </span>
+            <span class="hero-fact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Tafseer + Cloud Backup
+            </span>
+          </div>
+        </div>
+
+        <!-- Dual Device Showcase with Mobile Switcher -->
+        <div class="hero-visual">
+          <div class="mobile-preview-tabs" role="tablist" aria-label="Switch app preview screen">
+            <button type="button" class="preview-tab-btn active" data-screen="home" role="tab" aria-selected="true">Home Index</button>
+            <button type="button" class="preview-tab-btn" data-screen="player" role="tab" aria-selected="false">Live Reader</button>
+          </div>
+
+          <div class="device-showcase-wrap" aria-label="Real Screenshots of Juz Amma on Android">
+            <div class="device-frame" id="previewFrameHome" data-mobile-hidden="false">
+              <div class="device-bezel">
+                <div class="device-camera"></div>
+                <img
+                  src="/assets/images/screen_home.png"
+                  alt="Juz Amma Android App Home Screen showing Continue Listening banner and Surahs list"
+                  class="app-screenshot"
+                  width="412"
+                  height="892"
+                  loading="eager"
+                >
+              </div>
+            </div>
+
+            <div class="device-frame" id="previewFramePlayer" data-mobile-hidden="true">
+              <div class="device-bezel">
+                <div class="device-camera"></div>
+                <img
+                  src="/assets/images/screen_player.png"
+                  alt="Juz Amma Full Screen Live Player showing Uthmani Arabic script and translations"
+                  class="app-screenshot"
+                  width="412"
+                  height="892"
+                  loading="eager"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW FEATURE 1: Interactive Live Web Reader & Audio Preview -->
+    <section class="section section-tint" id="live-reader" aria-labelledby="reader-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="reader-title" class="section-title">Try Juz 'Amma right here</h2>
+          <p class="section-desc">
+            Read real Ayahs with Urdu, Hindi, and English side by side, explore Ayah-by-Ayah Tafseer, and listen to Sheikh Mishary Alafasy recite Bismillah followed by Surah Al-Ikhlas.
+          </p>
+        </div>
+
+        <div class="reader-shell">
+          <!-- Surah Tabs -->
+          <div class="reader-surah-strip" id="readerSurahTabs" role="tablist" aria-label="Select a Surah to preview">
+            <button type="button" class="surah-chip active" data-surah="112" role="tab" aria-selected="true">
+              <span class="chip-audio-dot" aria-hidden="true"></span>
+              112 • Al-Ikhlas (Audio Live)
+            </button>
+            <button type="button" class="surah-chip" data-surah="113" role="tab" aria-selected="false">113 • Al-Falaq</button>
+            <button type="button" class="surah-chip" data-surah="114" role="tab" aria-selected="false">114 • An-Nas</button>
+            <button type="button" class="surah-chip" data-surah="103" role="tab" aria-selected="false">103 • Al-Asr</button>
+            <button type="button" class="surah-chip" data-surah="108" role="tab" aria-selected="false">108 • Al-Kawthar</button>
+            <button type="button" class="surah-chip" data-surah="97" role="tab" aria-selected="false">97 • Al-Qadr</button>
+          </div>
+
+          <!-- Controls Bar -->
+          <div class="reader-toolbar">
+            <div class="lang-toggle-group" role="group" aria-label="Toggle translation languages">
+              <button type="button" class="lang-pill active" data-lang="urdu">Urdu (اردو)</button>
+              <button type="button" class="lang-pill active" data-lang="hindi">Hindi (हिंदी)</button>
+              <button type="button" class="lang-pill active" data-lang="english">English</button>
+              <button type="button" class="lang-pill" data-lang="roman">Roman Urdu</button>
+            </div>
+
+            <div class="reader-controls-right">
+              <div class="font-step-group" role="group" aria-label="Arabic font size">
+                <button type="button" id="fontDecBtn" class="font-step-btn" title="Decrease Arabic text size">A-</button>
+                <button type="button" id="fontIncBtn" class="font-step-btn" title="Increase Arabic text size">A+</button>
+              </div>
+
+              <button type="button" id="webPlaySurahBtn" class="audio-preview-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3" />
+                </svg>
+                <span>Play Bismillah + Surah</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Reader Content -->
+          <div class="reader-body">
+            <div id="webBismillahBanner" class="bismillah-banner">
+              <div class="bismillah-arabic">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+              <div id="webBismillahSub" class="bismillah-sub">Recited before every Surah in Juz 30 • Click Play to listen</div>
+            </div>
+
+            <div id="webAyahFeed" class="ayah-feed" aria-live="polite">
+              <p style="text-align:center; padding:24px; color: var(--ink-muted);">Loading Ayahs...</p>
+            </div>
+          </div>
+
+          <div class="reader-footer-bar">
+            <span class="reader-footer-note">
+              Web preview includes 6 Surahs. Download the Android APK for all 37 Surahs and 564 offline Ayah audio files.
+            </span>
+            <a href="/downloads/juz-amma-v2.apk" class="btn btn-primary btn-sm" download>Get All 37 Surahs Offline</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's New in Version 2 Bento Capabilities -->
+    <section class="section section-white" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="features-title" class="section-title">What Version 2 brings to your phone</h2>
+          <p class="section-desc">
+            Every update built around calm recitation, authentic scholarship, and reliable offline persistence.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-7 bento-featured">
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </div>
+            <h3>Bismillah Pre-Roll &amp; Quad-Script Translations</h3>
+            <p>
+              Every Surah opens smoothly with Bismillah recitation before Ayah 1. Read verified Tanzil Uthmani calligraphy alongside Maulana Jalandhry's Urdu, Farooq Khan &amp; Nadwi's Devanagari Hindi, Saheeh International English, and Roman Urdu — plus spoken Urdu meaning audio by Shamshad Ali Khan.
+            </p>
+            <div class="mini-pill-row">
+              <span class="mini-pill">Uthmani Script</span>
+              <span class="mini-pill">Urdu Text + Audio</span>
+              <span class="mini-pill">Hindi Text</span>
+              <span class="mini-pill">English</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-5">
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </div>
+            <h3>Ayah-by-Ayah Tafseer + 1-Click Translate</h3>
+            <p>
+              Each of the 564 Ayahs carries dedicated verse-specific Al-Mukhtasar commentary (Hindi &amp; English offline) alongside full classical Tafsir Ibn Kathir with 1-click online translation into 10+ languages.
+            </p>
+            <div class="mini-pill-row">
+              <span class="mini-pill mini-pill-light">564 Ayah Notes</span>
+              <span class="mini-pill mini-pill-light">Ibn Kathir</span>
+              <span class="mini-pill mini-pill-light">Shan-e-Nuzool</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-4">
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+              </svg>
+            </div>
+            <h3>Optional Cloud Backup</h3>
+            <p>
+              Use completely offline without signing in, or connect Google once to sync your Pinned Surahs, Custom Folders, Ayah Notes, Reading Streaks, and Badges cleanly across devices.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-4">
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+            </div>
+            <h3>Timezone-Accurate Smart Reminders</h3>
+            <p>
+              Set Daily Quran reminders, evening Streak Saver alerts, and Friday Jummah Mubarak notifications tuned strictly to your local phone clock, backed by Firebase broadcast alerts.
+            </p>
+          </article>
+
+          <article class="bento-card bento-span-4">
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="17 1 21 5 17 9" />
+                <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+                <polyline points="7 23 3 19 7 15" />
+                <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+              </svg>
+            </div>
+            <h3>Hifz Loop &amp; WhatsApp Cards</h3>
+            <p>
+              Repeat single Ayahs (1x–5x or continuous), adjust speed (0.75x–2.0x), control playback from your lock screen, and export high-resolution emerald calligraphy cards in Urdu, Hindi, or English.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW FEATURE 2: Interactive Complete Juz 30 Directory (78–114) -->
+    <section class="section section-tint" id="surahs" aria-labelledby="directory-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="directory-title" class="section-title">All 37 Surahs in Juz 'Amma</h2>
+          <p class="section-desc">
+            Search by English name, Arabic script, meaning, or Surah number (78–114). Tap any Surah to inspect its revelation context (Shan-e-Nuzool), core themes, and lessons.
+          </p>
+        </div>
+
+        <div class="directory-controls">
+          <div class="search-box-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <label for="surahSearch" class="sr-only">Search Surahs in Juz 30</label>
+            <input type="search" id="surahSearch" class="search-input" placeholder="Search Surah (e.g. An-Naba, 112, Mercy, الفلق)...">
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter Surahs by revelation place">
+            <button type="button" class="filter-btn active" data-filter="all">All (37)</button>
+            <button type="button" class="filter-btn" data-filter="Meccan">Meccan (34)</button>
+            <button type="button" class="filter-btn" data-filter="Medinan">Medinan (3)</button>
+          </div>
+        </div>
+
+        <div id="surahsGrid" class="surahs-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Specifications, SHA-256 Verification & Easy Install Guide -->
+    <section class="section section-white" id="details" aria-labelledby="details-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="details-title" class="section-title">Release Specifications &amp; Install Guide</h2>
+          <p class="section-desc">
+            Verified production Android APK details and checksum for safe sideloading.
+          </p>
+        </div>
+
+        <div class="specs-panel">
+          <div class="specs-table">
+            <div class="specs-item">
+              <span class="specs-key">Application</span>
+              <span class="specs-val">Juz Amma — Quran Player &amp; Reader</span>
+            </div>
+            <div class="specs-item">
+              <span class="specs-key">Package ID</span>
+              <span class="specs-val mono-val">com.juzamma.app</span>
+            </div>
+            <div class="specs-item">
+              <span class="specs-key">Release Version</span>
+              <span class="specs-val">Version 2 (Dec 1, 2026)</span>
+            </div>
+            <div class="specs-item">
+              <span class="specs-key">Package Size</span>
+              <span class="specs-val">100.1 MB (Complete Offline)</span>
+            </div>
+            <div class="specs-item">
+              <span class="specs-key">Android Support</span>
+              <span class="specs-val">Android 5.0 (API 21) – Android 15 (API 35)</span>
+            </div>
+            <div class="specs-item">
+              <span class="specs-key">Offline Coverage</span>
+              <span class="specs-val">37 Surahs • 564 Ayahs • Audio + Tafseer</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="specs-table">
+              <div class="specs-item">
+                <span class="specs-key">Arabic Reciter</span>
+                <span class="specs-val">Sheikh Mishary Rashid Alafasy</span>
+              </div>
+              <div class="specs-item">
+                <span class="specs-key">Urdu Translator &amp; Audio</span>
+                <span class="specs-val">M. F. M. Jalandhry • Shamshad Ali Khan</span>
+              </div>
+              <div class="specs-item">
+                <span class="specs-key">Hindi Translation</span>
+                <span class="specs-val">Farooq Khan &amp; Saifur Rahman Nadwi</span>
+              </div>
+              <div class="specs-item">
+                <span class="specs-key">Tafseer Editions</span>
+                <span class="specs-val">Ibn Kathir &amp; Al-Mukhtasar</span>
+              </div>
+            </div>
+
+            <div class="hash-box">
+              <div class="hash-top">
+                <span class="hash-label">APK SHA-256 Checksum</span>
+                <button type="button" id="copyHashBtn" class="copy-hash-btn">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  Copy Hash
+                </button>
+              </div>
+              <code id="hashCode" class="hash-str">3C10894A0F349C031A1FD47B871CBE99EEB57C50C47C65E52EA3E87C887E93FD</code>
+            </div>
+
+            <div style="margin-top: 16px;">
+              <a href="/downloads/juz-amma-v2.apk" class="btn btn-primary" download style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Release APK (100.1 MB)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="install-steps">
+          <div class="install-step-card">
+            <span class="step-badge">1</span>
+            <div>
+              <h4>Download APK</h4>
+              <p>Tap any Download APK button to save <code>juz-amma-v2.apk</code> directly to your Android Downloads folder.</p>
+            </div>
+          </div>
+          <div class="install-step-card">
+            <span class="step-badge">2</span>
+            <div>
+              <h4>Allow Browser Install</h4>
+              <p>Open the downloaded file and allow "Install unknown apps" for Chrome or Files if prompted once by Android.</p>
+            </div>
+          </div>
+          <div class="install-step-card">
+            <span class="step-badge">3</span>
+            <div>
+              <h4>Recite Anywhere</h4>
+              <p>Launch Juz Amma, optionally connect Google to sync notes &amp; streaks, or skip straight to offline reading.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Modal Sheet (Tafseer + 1-Click Translate & Surah Overview) -->
+  <div id="infoModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Tafseer Details</h3>
+          <div id="modalSubtitle" class="modal-subtitle"></div>
+        </div>
+        <button type="button" id="modalCloseBtn" class="modal-close-btn" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Sticky Bottom Action Bar on Mobile -->
+  <div class="mobile-sticky-bar" aria-label="Mobile Quick Actions">
+    <a href="#live-reader" class="btn btn-secondary">Try Reader</a>
+    <a href="/downloads/juz-amma-v2.apk" class="btn btn-primary" download>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <polyline points="7 10 12 15 17 10" />
+        <line x1="12" y1="15" x2="12" y2="3" />
+      </svg>
+      APK (100.1 MB)
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <h4>Juz Amma — Quran Player &amp; Reader</h4>
+          <p>
+            An offline-first, scholarly authentic native Android reading and listening sanctuary for the 30th Juz of the Holy Quran.
+          </p>
+          <p style="margin-top: 8px;">
+            Support: <a href="mailto:contact@maviyaattar.dev" style="font-weight: 700; color: var(--emerald-800);">contact@maviyaattar.dev</a>
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Links">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/version.json" target="_blank" rel="noopener">Release Manifest</a>
+          <a href="/downloads/juz-amma-v2.apk" download>Download APK (v2)</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 Juz Amma • Built by <a href="https://maviyaattar.dev" target="_blank" rel="noopener" style="font-weight: 700; color: var(--emerald-800);">Maviya Attar</a>.
+        </div>
+        <div>
+          Free Educational Release • Zero Ads • Authentic Sources
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
